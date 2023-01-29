@@ -3,7 +3,7 @@
 
 ---
 
-*  RAII can be summarized as follows:
+### RAII can be summarized as follows:
 
 * encapsulate each resource into a class, where
   > the constructor acquires the resource and establishes all class invariants or throws an exception if that cannot be done,
