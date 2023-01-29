@@ -75,7 +75,7 @@ void locked_foo()
 ```
 <br>
 
-## [Scope Guard Statement](https://dlang.org/spec/statement.html#ScopeGuardStatement)
+# [Scope Guard Statement](https://dlang.org/spec/statement.html#ScopeGuardStatement)
 [Scope Exit](https://en.cppreference.com/w/cpp/experimental/scope_exit)
 ### The scope guard statement is a better approach:
 ```
