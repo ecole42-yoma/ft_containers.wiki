@@ -130,7 +130,7 @@ Usually, at least basic exception safety is required to write robust code. Highe
 
 <br>
 
-# Example
+# [Example](https://en.wikipedia.org/wiki/Exception_safety#Example)
 Consider a smart vector type, such as C++'s std::vector or Java's ArrayList. When an item x is added to a vector v, the vector must actually add x to the internal list of objects and update a count field that says how many objects are in v. It may also need to allocate new memory if the existing capacity isn't sufficient.
 
 Exception safety alternatives:
