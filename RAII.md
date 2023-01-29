@@ -13,3 +13,9 @@
   > has automatic storage duration or temporary lifetime itself, or
 
   > has lifetime that is bounded by the lifetime of an automatic or temporary object
+
+
+<br>
+
+### Ref
+[Strou strup - Why doesn't C++ provide a "finally" construct?](https://www.stroustrup.com/bs_faq2.html#finally)
