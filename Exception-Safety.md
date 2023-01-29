@@ -14,7 +14,7 @@ void locked_foo()
 <br>
 
 ## [RAII](https://en.cppreference.com/w/cpp/language/raii)
-### RAII is scoped destruction, and the example can be fixed by providing a Lock struct with a destructor that gets called upon the exit of the scope:
+**RAII is scoped destruction, and the example can be fixed by providing a Lock struct with a destructor that gets called upon the exit of the scope:**
 ```
 struct Lock
 {
@@ -58,7 +58,7 @@ void locked_foo()
 <br>
 
 # [try-finally]()
-### The try-finally solution to the same problem looks like:
+**The try-finally solution to the same problem looks like:**
 ```
 void locked_foo()
 {
@@ -80,7 +80,8 @@ void locked_foo()
 
 # [Scope Guard Statement](https://dlang.org/spec/statement.html#ScopeGuardStatement)
 [Scope Exit](https://en.cppreference.com/w/cpp/experimental/scope_exit)
-### The scope guard statement is a better approach:
+
+**The scope guard statement is a better approach:**
 ```
 void locked_foo()
 {
