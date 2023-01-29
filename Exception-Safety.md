@@ -113,10 +113,17 @@ writeln();
 
 The [C++ standard library](https://en.wikipedia.org/wiki/C%2B%2B_standard_library) provides several levels of exception safety (in decreasing order of safety):[[8]](https://en.wikipedia.org/wiki/Exception_safety#cite_note-Stroustrup-8)
 
-1. **No-throw guarantee**, also known as **failure transparency**: Operations are guaranteed to succeed and satisfy all requirements even in exceptional situations. If an exception occurs, it will be handled internally and not observed by clients.
-2. **Strong exception safety**, also known as **commit or rollback semantics**: Operations can fail, but failed operations are guaranteed to have no side effects, leaving the original values intact.[[9]](https://en.wikipedia.org/wiki/Exception_safety#cite_note-9)
-3. **Basic exception safety**: Partial execution of failed operations can result in side effects, but all [invariants](https://en.wikipedia.org/wiki/Invariant_(computer_science)) are preserved. Any stored data will contain valid values which may differ from the original values. [Resource leaks](https://en.wikipedia.org/wiki/Resource_leak) (including [memory leaks](https://en.wikipedia.org/wiki/Memory_leak)) are commonly ruled out by an invariant stating that all resources are accounted for and managed.
-4. **No exception safety**: No guarantees are made
+### 1. No-throw guarantee
+**also known as **failure transparency**: Operations are guaranteed to succeed and satisfy all requirements even in exceptional situations. If an exception occurs, it will be handled internally and not observed by clients.
+
+### 2. Strong exception safety
+also known as **commit or rollback semantics**: Operations can fail, but failed operations are guaranteed to have no side effects, leaving Ethe original values intact.[[9]](https://en.wikipedia.org/wiki/Exception_safety#cite_note-9)
+
+### 3. Basic exception safety
+Partial execution of failed operations can result in side effects, but all [invariants](https://en.wikipedia.org/wiki/Invariant_(computer_science)) are preserved. Any stored data will contain valid values which may differ from the original values. [Resource leaks](https://en.wikipedia.org/wiki/Resource_leak) (including [memory leaks](https://en.wikipedia.org/wiki/Memory_leak)) are commonly ruled out by an invariant stating that all resources are accounted for and managed.
+
+###4. No exception safety
+No guarantees are made
 
 Usually, at least basic exception safety is required to write robust code. Higher levels of safety can sometimes be difficult to achieve, and might incur an overhead due to extra copying. A key mechanism for exception safety is a finally clause, or similar [exception handling syntax](https://en.wikipedia.org/wiki/Exception_handling_syntax), which ensure that certain code is always run when a block is exited, including by exceptions. Several languages have constructs that simplify this, notably using the [dispose pattern](https://en.wikipedia.org/wiki/Dispose_pattern), named as using, with, or try-with-resources.
 
