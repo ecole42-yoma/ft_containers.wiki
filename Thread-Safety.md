@@ -1,7 +1,4 @@
-https://en.cppreference.com/w/cpp/container -> Thread Safety Part
----
-
-# Thread Safety
+# [Thread Safety](https://en.cppreference.com/w/cpp/container)
 1. All container functions can be called concurrently by different threads on different containers.
 
 2. All const member functions can be called concurrently by different threads on the same container.
