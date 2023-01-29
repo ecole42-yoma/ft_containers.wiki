@@ -131,18 +131,18 @@ Usually, at least basic exception safety is required to write robust code. Highe
 <br>
 
 # [Example](https://en.wikipedia.org/wiki/Exception_safety#Example)
-Consider a smart vector type, such as C++'s std::vector or Java's ArrayList. When an item x is added to a vector v, the vector must actually add x to the internal list of objects and update a count field that says how many objects are in v. It may also need to allocate new memory if the existing capacity isn't sufficient.
+Consider a smart vector type, such as C++'s std::vector or Java's ArrayList. When an item `x` is added to a vector v, the vector must actually add `x` to the internal list of objects and update a count field that says how many objects are in `v`. It may also need to allocate new memory if the existing capacity isn't sufficient.
 
 Exception safety alternatives:
 
 * No-throw (or No-fail) guarantee
 > Implemented by ensuring that memory allocation never fails, or by defining the insert function's behavior on allocation failure (for example, by having the function return a boolean result indicating whether the insertion took place).
 * Strong exception safety
-> Implemented by doing any necessary allocation first, and then swapping buffers if no errors are encountered (the [copy-and-swap](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms/Copy-and-swap) idiom). In this case, either the insertion of x into v succeeds, or v remains unchanged despite the allocation failure.
+> Implemented by doing any necessary allocation first, and then swapping buffers if no errors are encountered (the [copy-and-swap](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms/Copy-and-swap) idiom). In this case, either the insertion of `x` into `v` succeeds, or `v` remains unchanged despite the allocation failure.
 * Basic exception safety
-> Implemented by ensuring that the count field is guaranteed to reflect the final size of v. For example, if an error is encountered, the insert function might completely deallocate v and reset its count field to zero. On failure, no resources are leaked, but v's old value is not preserved.
+> Implemented by ensuring that the count field is guaranteed to reflect the final size of `v`. For example, if an error is encountered, the insert function might completely deallocate `v` and reset its count field to zero. On failure, no resources are leaked, but `v`'s old value is not preserved.
 * No exception safety
-> An insertion failure might lead to corrupted content in v, an incorrect value in the count field, or a [resource leak](https://en.wikipedia.org/wiki/Resource_leak).
+> An insertion failure might lead to corrupted content in `v`, an incorrect value in the count field, or a [resource leak](https://en.wikipedia.org/wiki/Resource_leak).
 
 
 <br>
