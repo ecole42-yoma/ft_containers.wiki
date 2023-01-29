@@ -114,7 +114,7 @@ writeln();
 
 The [C++ standard library](https://en.wikipedia.org/wiki/C%2B%2B_standard_library) provides several levels of exception safety (in decreasing order of safety):[[8]](https://en.wikipedia.org/wiki/Exception_safety#cite_note-Stroustrup-8)
 
-### 1. No-throw guarantee
+### 1. No-throw (or No-fail) guarantee
 > **also known as **failure transparency**: Operations are guaranteed to succeed and satisfy all requirements even in exceptional situations. If an exception occurs, it will be handled internally and not observed by clients.
 
 ### 2. Strong exception safety
@@ -135,7 +135,7 @@ Consider a smart vector type, such as C++'s std::vector or Java's ArrayList. Whe
 
 Exception safety alternatives:
 
-* No-throw guarantee
+* No-throw (or No-fail) guarantee
 > Implemented by ensuring that memory allocation never fails, or by defining the insert function's behavior on allocation failure (for example, by having the function return a boolean result indicating whether the insertion took place).
 * Strong exception safety
 > Implemented by doing any necessary allocation first, and then swapping buffers if no errors are encountered (the [copy-and-swap](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms/Copy-and-swap) idiom). In this case, either the insertion of x into v succeeds, or v remains unchanged despite the allocation failure.
