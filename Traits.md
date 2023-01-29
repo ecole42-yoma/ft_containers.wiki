@@ -11,7 +11,9 @@
 
 <br>
 
-# Iterator traits
+# [Iterator traits](https://en.cppreference.com/w/cpp/iterator/iterator_traits)
+> Traits class defining properties of iterators.
+
 |Member type|Definition|
 |:---|:---|
 difference_type | Iter::difference_type
