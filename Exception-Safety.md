@@ -94,7 +94,7 @@ void locked_foo()
 }
 ```
 
-**[scope guard statement](https://dlang.org/spec/statement.html#ScopeGuardStatement) is:**
+#### What is [scope guard statement](https://dlang.org/spec/statement.html#ScopeGuardStatement) is:
 ```
 write("1");
 {
