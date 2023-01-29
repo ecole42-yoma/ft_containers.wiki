@@ -39,6 +39,8 @@ void locked_foo()
     foo();  // do processing
 }
 ```
+> The RAII solution often requires the creation of an extra dummy struct, which is both a lot of lines of code to write and a lot of clutter obscuring the control flow logic. This is worthwhile to manage resources that must be cleaned up and that appear more than once in a program, but it is clutter when it only needs to be done once. 
+
 <br>
 
 > Resource Acquisition Is Initialization or RAII, is a C++ programming technique which binds the life cycle of a resource that must be acquired before use (allocated heap memory, thread of execution, open socket, open file, locked mutex, disk space, database connection—anything that exists in limited supply) to the [lifetime](https://en.cppreference.com/w/cpp/language/lifetime) of an object.
@@ -73,7 +75,9 @@ void locked_foo()
     }
 }
 ```
+> The try-finally solution separates the unwinding code from the setup, and it can often be a visually large separation. Closely related code should be grouped together.
 <br>
+
 
 # [Scope Guard Statement](https://dlang.org/spec/statement.html#ScopeGuardStatement)
 [Scope Exit](https://en.cppreference.com/w/cpp/experimental/scope_exit)
