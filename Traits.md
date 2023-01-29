@@ -23,3 +23,32 @@ reference | Iter::reference
 iterator_category | Iter::iterator_category
 
 <a href="https://cplusplus.com/reference/iterator/iterator_traits/"><img width="792" alt="image" src="https://user-images.githubusercontent.com/71107230/215325350-a642f0d2-1aab-4aff-8da7-4be1ad6b3d35.png"></a>
+
+<br>
+
+```
+template<class Iterator>
+   struct iterator_traits {
+   typedef typename Iterator::iterator_category iterator_category;
+   typedef typename Iterator::value_type value_type;
+   typedef typename Iterator::difference_type difference_type;
+   typedef typename Iterator::pointer pointer;
+   typedef typename Iterator::reference reference;
+   };
+template<class Type>
+   struct iterator_traits<Type*> {
+   typedef random_access_iterator_tag iterator_category;
+   typedef Type value_type;
+   typedef ptrdiff_t difference_type;
+   typedef Type *pointer;
+   typedef Type& reference;
+   };
+template<class Type>
+   struct iterator_traits<const Type*> {
+   typedef random_access_iterator_tag iterator_category;
+   typedef Type value_type;
+   typedef ptrdiff_t difference_type;
+   typedef const Type *pointer;
+   typedef const Type& reference;
+   };
+```
