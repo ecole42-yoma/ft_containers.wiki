@@ -151,3 +151,5 @@ Exception safety alternatives:
 [Dlang - Exception Safety](https://dlang.org/articles/exception-safe.html)
 
 [Strou strup - Why doesn't C++ provide a "finally" construct?](https://www.stroustrup.com/bs_faq2.html#finally)
+
+[Wikipedia n exception Safety](https://en.wikipedia.org/wiki/Exception_safety)
