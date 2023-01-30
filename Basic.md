@@ -9,6 +9,10 @@
   * https://pvs-studio.com/en/blog/posts/0989/
 
 ---
+
+[Red Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
+
+
 * Set or Map : operator< (or >) 는 다음과 같은 조건들을 만족해야 합니다. (A 랑 B 가 다른 객체라면)
 ```
 A < A 는 거짓
