@@ -26,4 +26,4 @@ A == B 이면 A < B 와 B < A 둘 다 거짓
 A == B 이고 B == C 이면 A == C
 ```
 
-[Template Debuger](http://metashell.org/)
+[Template Debugger](http://metashell.org/)
