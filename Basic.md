@@ -1,12 +1,21 @@
+### Ref
+* Standard containers
+  * [ GCC ](https://github.com/gcc-mirror/gcc/blob/releases/gcc-3.1/libstdc%2B%2B-v3/include/bits/stl_vector.h)
+  * [ LLVM ](https://github.com/llvm-mirror/libcxx/blob/master/include/vector)
+  * [ BOOST ](https://github.com/boostorg/container/blob/develop/include/boost/container/vector.hpp)
+
+* Non-standard containers
+  * https://www.boost.org/doc/libs/develop/doc/html/container/non_standard_containers.html
+  * https://pvs-studio.com/en/blog/posts/0989/
+
+---
+
+### Info
 * [typeinfo](https://en.cppreference.com/w/cpp/header/typeinfo)
 
 * [typeid](https://en.cppreference.com/w/cpp/language/typeid)
 
 * [template argument deduction](https://en.cppreference.com/w/cpp/language/template_argument_deduction)
-
-* Non-standard containers
-  * https://www.boost.org/doc/libs/develop/doc/html/container/non_standard_containers.html
-  * https://pvs-studio.com/en/blog/posts/0989/
 
 ---
 
