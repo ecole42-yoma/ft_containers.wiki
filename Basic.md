@@ -10,8 +10,6 @@
 
 <br>
 
----
-
 # Info
 * [typeinfo](https://en.cppreference.com/w/cpp/header/typeinfo)
 
@@ -19,12 +17,9 @@
 
 * [template argument deduction](https://en.cppreference.com/w/cpp/language/template_argument_deduction)
 
----
+* [Red Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
 
-[Red Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
-
-
-* Set or Map : operator< (or >) 는 다음과 같은 조건들을 만족해야 합니다. (A 랑 B 가 다른 객체라면)
+* Set or Map : operator< (or >) 는 다음과 같은 조건을 만족 해야한다. (A 랑 B 가 다른 객체라면)
 ```
 A < A 는 거짓
 
@@ -36,8 +31,6 @@ A == B 이면 A < B 와 B < A 둘 다 거짓
 
 A == B 이고 B == C 이면 A == C
 ```
-
----
 
 # Util
 [Template Debugger](http://metashell.org/)
