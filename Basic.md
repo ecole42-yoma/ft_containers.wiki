@@ -2,6 +2,7 @@
 * Standard containers
   * [ GCC 98 ](https://github.com/gcc-mirror/gcc/blob/releases/gcc-3.1/libstdc%2B%2B-v3/include/bits/stl_vector.h)
   * [ GCC 23 ](https://github.com/gcc-mirror/gcc/blob/master/libstdc%2B%2B-v3/include/bits/stl_vector.h)
+  * [ GCC docs ](https://gcc.gnu.org/onlinedocs/gcc-11.2.0/libstdc++/api/files.html)
   * [ LLVM ](https://github.com/llvm-mirror/libcxx/blob/master/include/vector)
   * [ BOOST ](https://github.com/boostorg/container/blob/develop/include/boost/container/vector.hpp)
 
